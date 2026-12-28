@@ -14,9 +14,27 @@ const sponsors = [
   },
 
   {
-    name: "Canva",
-    logo: "/sponsors/CANVA-LOGO.webp",
-    url: "https://www.canva.com/",
+    name: "The Argosy Foundation",
+    logo: "/sponsors/ARGOSY-FOUNDATION-LOGO.png",
+    url: "https://www.argosyfnd.org/",
+  },
+
+  {
+    name: "Chattanooga State Community College",
+    logo: "/sponsors/CHATT-STATE-LOGO.png",
+    url: "https://www.chattanoogastate.edu/",
+  },
+
+  {
+    name: "Roger's and Roger's CNC",
+    logo: "/sponsors/ROGER'S-AND-ROGER'S-LOGO.png",
+    url: "https://rogersandrogerscnc.com/",
+  },
+
+  {
+    name: "Powered by Hack Club",
+    logo: "/sponsors/HACK-CLUB-LOGO.png",
+    url: "https://hackclub.com/",
   },
 
 ];
