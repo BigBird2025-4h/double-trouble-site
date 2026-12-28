@@ -20,10 +20,6 @@ export default function Footer() {
             Contact
           </Link>
         </div>
-
-        <p className="mt-4 text-xs text-cream/60">
-          made with ❤️ by Noah H
-        </p>
       </div>
     </footer>
   );
